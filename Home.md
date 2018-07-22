@@ -1,1 +1,1 @@
-Welcome to the Lola-Bot wiki!
+### Welcome to the Lola | Discord Bot wiki!
